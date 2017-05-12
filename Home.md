@@ -1,1 +1,1 @@
-Manual da criação de conteúdo.
+Manual de uso e administração.
