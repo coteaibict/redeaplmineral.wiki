@@ -1,0 +1,69 @@
+Como as informações de conteúdos e configurações são gravadas em banco de dados, a melhor forma de exibir conteúdo dinâmico é por consultas no banco. O módulo Views provê uma interface poderosa e cheia de possibilidades que, basicamente, faz consultas na base de dados e exibe um HTML dos resultados. 
+
+Note que precisará habilitar o Views UI para acessar a administração das views pela interface. Com o Views UI instalado, pelo menu [Gerenciar > Estrutura > Views](www.redeaplmineral.org.br/admin/structure/views).
+
+#### ATENÇÃO: As views existentes, providas pelas features específicas do projeto e padrões do sistema não devem ser alteradas. Caso haja essa necessidade, consultar o responsável pelo desenvolvimento do sistema.
+
+Podemos ver algumas views padrão, desabilitadas. Para conhecer um pouco do funcionamento, vamos habilitar e/ou clicar "editar" em views existentes, somente para verificar os resultados e quais as configurações usadas para atingi-los, como forma de estudo.
+
+Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo o conteúdo, formatado em tabela, incluindo um agrupamento navegável pela primeira letra do título do conteúdo. A navegação mostra a quantidade de conteúdos com título iniciado pela letra correspondente e a tabela é composta pelas colunas Título, Autor e Última atualização do conteúdo.
+
+### Página de administração das views
+
+![Página de administração das views](https://www.diigo.com/file/image/babopeoqzdsrseepcczcrrpeqse/Views+%7C+APL+Mineral.jpg)
+
+## Definição dos conceitos iniciais
+
+1. Uma view pode ser de diferentes tipos, que determina a estrutura inicial da consulta. Dependendo do tipo as possibilidades mudam. Módulos também podem prover tipos de views. Os tipos possíveis com as funções implementadas até agora são:
+
+    1.1. Comentários: Pela entidade "comment" (módulo Comment).  
+    1.2. Log entries: Por mensagens de registro no sistema (módulo Database Logging).  
+    1.3. Files: Por "arquivos" (módulo File).  
+    1.4. Media: Pela entidade "arquivos" (módulo Media entity).  
+    1.5. Media revisions: Por revisões da entidade "arquivos" (módulo Media entity).  
+    1.6. Revisões de conteúdo: Por revisões da entidade "node" (módulo Node).  
+    1.7. Conteúdo: Pela entidade "node" (módulo Node).  
+    1.8. Termos de taxonomia: Pela entidade “taxonomy” (módulo Taxonomy).  
+    1.9. Users: Pela entidade "user" (módulo User).  
+    1.10. Custom block revisions: Por revisões da entidade "block_content" (módulo Custom Block).  
+    1.11. Custom block: Pela entidade "block_content" (módulo Custom Block).  
+    1.12. Index Busca padrão: Pelos resultados providos pelo índice de pesquisa "Busca padrão" (módulo Search API).
+
+2. Uma view é formada por uma consulta base (display master/default), determinada inicialmente pelo tipo, e por outros displays opcionais, que geralmente contém pequenas variações da consulta base e podem ser complementares entre si. Cada display tem seu propósito, algumas particularidades, e módulos podem prover outros tipos de displays. Os tipos possíveis com as funções implementadas até agora são:
+
+    2.1. Default: Serve de base na criação de displays adicionais.  
+    2.2. Anexo: Anexo a um ou mais displays. Geralmente complementar.  
+    2.3. Bloco: Cria uma exibição na estrutura de bloco, podendo ser gerenciado na página de administração de blocos.  
+    2.4. Embed:  
+    2.5. Entity Reference:  
+    2.6. Entity Browser:  
+    2.7. Feed: Gera resultado em formato XML. Obrigatório informar uma URL para exibição do resultado.  
+    2.8. Página: Resulta em uma página. Obrigatório informar uma URL para exibição do resultado.
+
+3. Uma view pode sobrescrever a exibição de uma página já existente no sistema. Por exemplo, se for criado um display do tipo Página e definido que a URL do display é igual a uma URL do sistema, o HTML gerado para tal URL será composto pela view. Caso tenha mais de um display do tipo Página com a mesma definição de URL, será considerada a view que foi salva mais recente.
+
+4. Características comuns entre os displays de uma view:
+
+    4.1. Mostrar o nome: Exibido no topo da administração da view.  
+    4.2. Título: O título a ser exibido no resultado.  
+    4.3. Formato: O formato do resultado. Cada formato tem configurações específicas.  
+    4.4. Campos: Os campos a serem exibidos no resultado, caso o formato permita.  
+    4.5. Critério de filtragem: Dados determinados para limitar os resultados. Podem ser colocados como “expostos”, possibilitando o usuário alterar o filtro.  
+    4.6. Critérios de ordenação: Informações para ordenação dos resultados.  
+    4.7. Cabeçalho: Conteúdo do cabeçalho.  
+    4.8. Rodapé: Conteúdo do rodapé.  
+    4.9. Comportamento quando sem resultados: Exibido quando a consulta não retornar resultados.  
+    4.10. Paginador: Configurações do paginador dos resultados.  
+    4.11. Filtros contextuais: Dados determinados contextualmente, com parâmetros avançados na consulta, para tratar os resultados.  
+    4.12. Relacionamentos: Relações adicionais à consulta. Pode possibilitar mais opções de campos, filtros contextuais e outras configurações não disponíveis na consulta inicial.  
+    4.13. Formulário exposto: Configurações do comportamento das opções dos filtros expostos, caso haja algum.  
+    4.14. Outros:  
+        4.14.1. Identificador textual: Nome de máquina do display, para identificação no sistema.  
+        4.14.2. Administrative comment: Comentários administrativos.  
+        4.14.3. Usar AJAX: Processa as requisições via AJAX.  
+        4.14.4. Esconder anexos no sumário: Trata exibição dos displays do tipo attachment no resumo.  
+        4.14.5. Links contextuais: Trata exibição de links contextuais.  
+        4.14.6. Usar agregação: Configura agregação dos dados da consulta nos resultados.  
+        4.14.7. Configurações da query: Configurações adicionais da consulta.  
+        4.14.8. Armazenamento de cache: Configura cache para os resultados.  
+        4.14.9. Classe CSS class: Determina classes CSS para o display.
