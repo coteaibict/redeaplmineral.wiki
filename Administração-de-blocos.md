@@ -18,3 +18,11 @@ Na página de administração de blocos, existe uma opção **Place block** rela
 ### Opções de configuração e contextualização do bloco
 
 ![Opções de configuração e contextualização do bloco](https://www.diigo.com/file/image/babopeoqzdsrscesddzcrrpdqqs/Configurar+bloco+%7C+APL+Mineral.jpg)
+
+## Lista e criação de blocos personalizados
+Pelo menu [Gerenciar > Estrutura > Layout de blocos > Custom block library](http://www.redeaplmineral.org.br/admin/structure/block/block-content)
+
+A criação de um bloco personalizado funciona bem semelhante à criação de um conteúdo do tipo **Página Básica**. Com o bloco criado, é possível inserí-lo em uma **região**.
+
+### Formulário de criação de bloco personalizado
+![Formulário de criação de bloco personalizado](https://www.diigo.com/file/image/babopeoqzdsrscpabdzcrrpdrbd/Adicionar+bloco+customizado+%7C+APL+Mineral.jpg)
