@@ -18,3 +18,7 @@ Nós também temos o papel Administrador, que recebe permissões completas para 
 ### Página de administração dos papéis de usuários
 
 ![Página de administração dos papéis de usuários](https://www.diigo.com/file/image/babopeoqzdsrscsaodzcrrpdsbb/Pap%C3%A9is+%7C+APL+Mineral.jpg)
+
+## Formulário de Edição / Criação de usuário
+
+![Formulário de Edição / Criação de usuário](https://www.diigo.com/file/image/babopeoqzdsrsdapppzcrrpdsrq/apl-admin+%7C+APL+Mineral.jpg)
