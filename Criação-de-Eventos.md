@@ -37,4 +37,16 @@ Não aparece para os leitores. Determina se o evento será tratado como **destaq
 
 Na lateral direita do formulário são exibidas informações do sistema, como a data em que o conteúdo foi salvo, o usuário que inseriu o conteúdo e pode fazer anotações administrativas sobre possíveis alterações.
 
-A URL é gerada automaticamente, mas também existe a opção de inserir uma URL personalizada manualmente.
+A URL é gerada automaticamente.
+
+#### Formulário para criação de eventos
+
+![Formulário para criação de eventos](https://www.diigo.com/file/image/babopeoqzdsrsadreczcrrpcroq/Criar+Eventos+%7C+APL+Mineral.jpg)
+
+#### Opção para envio de imagem
+
+![Opção para envio de imagem](https://www.diigo.com/file/image/babopeoqzdsrsaecqpzcrrpcrpd/Criar+Eventos+%7C+APL+Mineral.jpg)
+
+#### Navegador de imagens (biblioteca)
+
+![Navegador de imagens](https://www.diigo.com/file/image/babopeoqzdsrsaeooazcrrpcrqb/Criar+Eventos+%7C+APL+Mineral.jpg)
