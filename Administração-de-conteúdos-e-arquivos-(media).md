@@ -1,5 +1,5 @@
 ## Administração de conteúdo
-Pelo menu [Gerenciar > Conteúdo](http://www.redeaplmineral.org.br/admin/content).
+Pelo menu [Gerenciar > Conteúdo](http://www.redeaplmineral.org.br/admin/content)
 
 É exibida uma tabela com todo o conteúdo existente no site, com atalhos e opções para ações de gerenciamento de um conteúdo específico, ou ações em massa.
 
