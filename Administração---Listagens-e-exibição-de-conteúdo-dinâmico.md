@@ -153,3 +153,11 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
         Validador: Basic validation  
         Ação a prosseguir caso o valor do filtro não seja validado: Esconder view  
         MAIS: Modo glossário
+
+#### Display Página da view Glossário
+
+![Display Página da view Glorssário](https://www.diigo.com/file/image/babopeoqzdssbacaarzcrrqbqer/Gloss%C3%A1rio+%28Content%29+%7C+APL+Mineral.jpg)
+
+#### Display Anexo da view Glossário
+
+![Display Anexo da view Glossário](https://www.diigo.com/file/image/babopeoqzdssbaceedzcrrqbqpo/Gloss%C3%A1rio+%28Content%29+%7C+APL+Mineral.jpg)
