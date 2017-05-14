@@ -1,4 +1,4 @@
-Manual de uso e administração.
+## Manual de uso e administração.
 
 * Conteúdo  
     * [[Administração de conteúdos e arquivos (media)|Administração-de-conteúdos-e-arquivos-(media)]]  
@@ -11,4 +11,6 @@ Manual de uso e administração.
 * Blocos  
     * [[Administração de blocos|Administração-de-blocos]]  
 * Listagens e exibição de conteúdo dinâmico  
-    * [[Administração das listagens e exibição de conteúdo dinâmico|Administração---Listagens-e-exibição-de-conteúdo-dinâmico]]
+    * [[Administração das listagens e exibição de conteúdo dinâmico|Administração---Listagens-e-exibição-de-conteúdo-dinâmico]]  
+* Glossário  
+    * [[Expressões comuns de administração|Glossário---Expressões-comuns-de-administração]]
