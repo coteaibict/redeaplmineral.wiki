@@ -33,7 +33,7 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
     1.11. Custom block: Pela entidade "block_content" (módulo Custom Block).  
     1.12. Index Busca padrão: Pelos resultados providos pelo índice de pesquisa "Busca padrão" (módulo Search API).
 
-![Tipo de views](https://www.diigo.com/file/image/babopeoqzdssbababezcrrqbpra/Captura+de+Tela+2017-05-14+a%CC%80s+00.44.13.jpg?k=51319c0160d5b079affbd83d51bba7c9)
+![Tipos de views](https://www.diigo.com/file/image/babopeoqzdssbababezcrrqbpra/Captura+de+Tela+2017-05-14+a%CC%80s+00.44.13.jpg?k=51319c0160d5b079affbd83d51bba7c9)
 
 ## Tipos de displays
 
@@ -49,6 +49,8 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
     2.6. Entity Browser: Usada para criar navegadores de arquivos/media personalizados.  
     2.7. Feed: Gera resultado em formato XML. Obrigatório informar uma URL para exibição do resultado.  
     2.8. Página: Resulta em uma página. Obrigatório informar uma URL para exibição do resultado.
+
+![Tipos de displays](https://www.diigo.com/file/image/babopeoqzdssbabqddzcrrqbqcd/Captura+de+Tela+2017-05-14+a%CC%80s+00.54.19.jpg?k=b507062a74a71ad906e11c00a4275e1b)
 
 ## Reescrita páginas com views
 
