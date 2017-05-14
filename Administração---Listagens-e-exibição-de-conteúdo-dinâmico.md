@@ -34,9 +34,9 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
     2.1. Default: Serve de base na criação de displays adicionais.  
     2.2. Anexo: Anexo a um ou mais displays. Geralmente complementar.  
     2.3. Bloco: Cria uma exibição na estrutura de bloco, podendo ser gerenciado na página de administração de blocos.  
-    2.4. Embed:  
-    2.5. Entity Reference:  
-    2.6. Entity Browser:  
+    2.4. Embed: Permite incorporar um outro display ou view.  
+    2.5. Entity Reference: Referencia diferentes tipos de entidade.  
+    2.6. Entity Browser: Usada para criar navegadores de arquivos/media personalizados.  
     2.7. Feed: Gera resultado em formato XML. Obrigatório informar uma URL para exibição do resultado.  
     2.8. Página: Resulta em uma página. Obrigatório informar uma URL para exibição do resultado.
 
@@ -53,17 +53,52 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
     4.7. Cabeçalho: Conteúdo do cabeçalho.  
     4.8. Rodapé: Conteúdo do rodapé.  
     4.9. Comportamento quando sem resultados: Exibido quando a consulta não retornar resultados.  
-    4.10. Paginador: Configurações do paginador dos resultados.  
+    4.10. Paginador: Configurações do paginador dos resultados.
+
+    **Avançado**
+
     4.11. Filtros contextuais: Dados determinados contextualmente, com parâmetros avançados na consulta, para tratar os resultados.  
     4.12. Relacionamentos: Relações adicionais à consulta. Pode possibilitar mais opções de campos, filtros contextuais e outras configurações não disponíveis na consulta inicial.  
-    4.13. Formulário exposto: Configurações do comportamento das opções dos filtros expostos, caso haja algum.  
-    4.14. Outros:  
-        4.14.1. Identificador textual: Nome de máquina do display, para identificação no sistema.  
-        4.14.2. Administrative comment: Comentários administrativos.  
-        4.14.3. Usar AJAX: Processa as requisições via AJAX.  
-        4.14.4. Esconder anexos no sumário: Trata exibição dos displays do tipo attachment no resumo.  
-        4.14.5. Links contextuais: Trata exibição de links contextuais.  
-        4.14.6. Usar agregação: Configura agregação dos dados da consulta nos resultados.  
-        4.14.7. Configurações da query: Configurações adicionais da consulta.  
-        4.14.8. Armazenamento de cache: Configura cache para os resultados.  
-        4.14.9. Classe CSS class: Determina classes CSS para o display.
+    4.13. Formulário exposto: Configurações do comportamento das opções dos filtros expostos, caso haja algum.
+
+    **Outros**
+
+        4.13.1. Identificador textual: Nome de máquina do display, para identificação no sistema.  
+        4.13.2. Administrative comment: Comentários administrativos.  
+        4.13.3. Usar AJAX: Processa as requisições via AJAX.  
+        4.13.4. Esconder anexos no sumário: Trata exibição dos displays do tipo attachment no resumo.  
+        4.13.5. Links contextuais: Trata exibição de links contextuais.  
+        4.13.6. Usar agregação: Configura agregação dos dados da consulta nos resultados.  
+        4.13.7. Configurações da query: Configurações adicionais da consulta.  
+        4.13.8. Armazenamento de cache: Configura cache para os resultados.  
+        4.13.9. Classe CSS class: Determina classes CSS para o display.
+
+5. Características próprias dos tipos de displays de uma view:
+
+    5.1. Anexo
+
+        5.1.1. Anexar a: Determina a relação dos displays.
+        5.1.2. Posição do anexo: Determina a posição do anexo.
+        5.1.3. Filtros contextuais herdados: Determina herança de valores dos filtros contextuais.
+        5.1.4. Herdar filtros expostos: Determina herança das configurações de filtros expostos.
+        5.1.5. Acesso: Configura controle de acesso.
+
+    5.2. Bloco
+
+        5.2.1. Nome do bloco: Determina o nome do bloco.
+        5.2.2. Categoria de bloco: Categoriza o bloco para referências administrativas.
+        5.2.3. Allow settings: Permite que configurações sejam alteradas na administração de blocos.
+        5.2.4. Acesso: Configura controle de acesso.
+        5.2.5. Esconder o bloco se a saída da view for vazia: Determina se o bloco será exibido quando a view não retorna resultados.
+
+    5.3. Feed
+
+        5.3.1. Endereço: Configura a URL para o resultado.
+        5.3.2. Anexar a: Determina os displays para exibição do ícone de feed.
+        5.3.3. Acesso: Configura controle de acesso.
+
+    5.4. Página
+
+        5.4.1. Endereço: Configura a URL para o resultado.
+        5.4.2. Menu: Configura um item de menu com destino para o resultado.
+        5.4.3. Acesso: Configura controle de acesso.
