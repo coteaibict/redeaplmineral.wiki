@@ -171,10 +171,20 @@ Pelo menu [Gerenciar > Estrutura > Views > Adicionar view(www.redeaplmineral.org
 ### 1. Configurações na criação da view
 
     1.1. Nome da view: Conteúdo relacionado  
-    1.2. Exibir: Conteúdo  
-    1.3. Criar um bloco
+    1.2. Exibir (tipo): Conteúdo  
+    1.3. Criar um bloco (display
 
 #### Página de pré-criação da view
 
 ![Página de pré-criação da view](https://www.diigo.com/file/image/babopeoqzdssbbabaqzcrrqcasb/Adicionar+view+%7C+Drupal.jpg)
 
+### 2. Especificações necessárias
+
+    2.1. Um relacionamento com Conteúdo: Termos de taxonomia do node.  
+    2.2. Um filtro contextual Termo de taxonomia: ID do termo, a partir do relacionamento criado anteriormente.  
+    2.3. Um filtro contextual Conteúdo: Identificador.  
+    2.4. Distinto marcado em Configurações da query.
+
+#### Visualização geral das configurações
+
+![Visualização geral das configurações](https://www.diigo.com/file/image/babopeoqzdssbbecdszcrrqcdsr/Conte%C3%BAdo+relacionado+%28Conte%C3%BAdo%29+%7C+Drupal.jpg)
