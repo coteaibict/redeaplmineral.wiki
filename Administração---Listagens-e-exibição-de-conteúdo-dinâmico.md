@@ -33,6 +33,8 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
     1.11. Custom block: Pela entidade "block_content" (módulo Custom Block).  
     1.12. Index Busca padrão: Pelos resultados providos pelo índice de pesquisa "Busca padrão" (módulo Search API).
 
+![Tipo de views](https://www.diigo.com/file/image/babopeoqzdssbababezcrrqbpra/Captura+de+Tela+2017-05-14+a%CC%80s+00.44.13.jpg?k=51319c0160d5b079affbd83d51bba7c9)
+
 ## Tipos de displays
 
 **2.** Uma view é formada por uma consulta base (display master/default), determinada inicialmente pelo tipo, e por outros displays opcionais, que geralmente contém pequenas variações da consulta base e podem ser complementares entre si. Cada display tem seu propósito, algumas particularidades, e módulos podem prover outros tipos de displays.
