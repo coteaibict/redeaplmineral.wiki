@@ -161,3 +161,20 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
 #### Display Anexo da view Glossário
 
 ![Display Anexo da view Glossário](https://www.diigo.com/file/image/babopeoqzdssbaceedzcrrqbqpo/Gloss%C3%A1rio+%28Content%29+%7C+APL+Mineral.jpg)
+
+## Criação de um bloco "Conteúdo relacionado" através de uma view
+
+Para exemplificar uma possibilidade de **Listagens e exibição de conteúdo dinâmico**, segue um passo a passo ilustrado da implementação de um bloco **Conteúdo relacionado**, que usará as **Tags (categorias)** definidas nos conteúdos para listar "conteúdos relacionados" quando um conteúdo for exibido por completo, como por exemplo, uma notícia.
+
+Pelo menu [Gerenciar > Estrutura > Views > Adicionar view(www.redeaplmineral.org.br/admin/structure/views/add)
+
+### 1. Configurações na criação da view
+
+    1.1. Nome da view: Conteúdo relacionado  
+    1.2. Exibir: Conteúdo  
+    1.3. Criar um bloco
+
+#### Página de pré-criação da view
+
+![Página de pré-criação da view](https://www.diigo.com/file/image/babopeoqzdssbbabaqzcrrqcasb/Adicionar+view+%7C+Drupal.jpg)
+
