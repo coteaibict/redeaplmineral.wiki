@@ -229,3 +229,27 @@ Pelo menu [Gerenciar > Estrutura > Views > Adicionar view(www.redeaplmineral.org
 #### Configurações da query
 
 ![Configurações da query](https://www.diigo.com/file/image/babopeoqzdssbdbsoozcrrqdbeo/Conte%C3%BAdo+relacionado+%28Conte%C3%BAdo%29+%7C+Drupal.jpg)
+
+### Finalização
+
+Feito isso, é preciso acessar a página de **administração de blocos** e inserir o bloco criado em uma região. Os parâmetros de contextualização estão configurados na view, de forma que o bloco só será carregado/exibido se atender a todos os parâmetros.
+
+Outras configurações da view dependerá das necessidades de escopo. Por exemplo, os parâmetros **Critérios de ordenação**, **Campos** e **Quantidade de itens a exibir**, entre outros, não interferem na função de "Conteúdo relacionado".
+
+## Detalhes do funcionamento das especificações
+
+### 1. Relacionamento Conteúdo: Termos de taxonomia no node
+
+Com esse relacionamento inserido na view, é possível inserir mais itens em outros lugares na própria view. Sem esse relacionamento, a opção para o filtro contextual que vem a seguir, não aparece. O módulo views, dependendo do tipo de informação que é adicionada como relacionamento, cria possibilidade de campos, filtros contextuais e novos relacionamentos, que podem ser usados a partir da definição de um relacionamento. Esse é um comportamento padrão de views, importante para que as consultas sejam feitas corretamente, sem precisar carregar ou consultar informações desnecessárias que poderiam sobrecarregar a consulta.
+
+### 2. Filtro contextual Termo de taxonomia: ID do termo, a partir do relacionamento criado anteriormente
+
+Esse filtro usa o relacionamento que criamos para fazer uma condição complexa na consulta. No entanto, nós só precisamos marcar alguns checkboxes, eliminando a complexidade da programação. Com a condição criada, é aqui que a view nos dá o resultados de conteúdo relacionado. Todos os parâmetros para que as condições sejam feitas são passados por argumentos através de valores contidos na URL, tanto das páginas de listagem padrão das taxonomias quanto das páginas dos nodes. Algumas das opções que o filtro contextual nos dá acabam sendo um pouco redundantes, o que acaba aumentando um pouco o processamento da consulta, se fosse comparar com uma consulta feita programaticamente. Mas essa diferença de processamento da consulta é mínima, não interfere no resultado final do trabalho, nem mesmo se houver uma série de outras consultas que requerem alto processamento.
+
+### 3. Filtro contextual: Conteúdo: Identificador
+
+Essa é uma configuração mais simples, mas que também é importante para o resultado final da consulta feita pela view. A única coisa que essa parte faz, é verificar qual é o node atual. Caso o node atual esteja na lista de conteúdos gerados pela consulta da view, o node é excluído da exibição. Assim, isso evita mostrar como conteúdo relacionado, o conteúdo que estamos visualizando no momento.
+
+### 4. Distinto marcado nas configurações da query
+
+Não menos importante que as outras configurações, aqui a gente diz pra view, que force um pouco a consulta para que não retorne o mesmo conteúdo na listagem. Assim garantimos que não teremos duplicação de itens na lista de conteúdo relacionado, já que estamos trabalhando com múltiplos valores e interligando conteúdos que já estão relacionados mais de uma vez, quando eles têm mais de um termo de taxonomia em comum.
