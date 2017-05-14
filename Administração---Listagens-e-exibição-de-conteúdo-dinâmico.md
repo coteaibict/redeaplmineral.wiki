@@ -188,3 +188,28 @@ Pelo menu [Gerenciar > Estrutura > Views > Adicionar view(www.redeaplmineral.org
 #### Visualização geral das configurações
 
 ![Visualização geral das configurações](https://www.diigo.com/file/image/babopeoqzdssbbecdszcrrqcdsr/Conte%C3%BAdo+relacionado+%28Conte%C3%BAdo%29+%7C+Drupal.jpg)
+
+### 3. Detalhes das especificações necessárias
+
+    3.1. Relacionamento Conteúdo: Termo de taxonomia do node  
+    Escolher qual(is) vocabulário(s) contém os termos para exibição do conteúdo relacionado.  
+    Marcar a relação como obrigatória.
+
+#### Relacionamento Conteúdo: Termo de taxonomia do node
+
+![Relacionamento Conteúdo: Termo de taxonomia do node](https://www.diigo.com/file/image/babopeoqzdssbcscorzcrrqcsrq/Conte%C3%BAdo+relacionado+%28Conte%C3%BAdo%29+%7C+Drupal.jpg)
+
+    3.2. Filtro contextual Termo de taxonomia: ID do termo, a partir do relacionamento criado anteriormente  
+    Fornecer um valor padrão.  
+    Tipo: ID do termo de taxonomia a partir da URL.  
+    Carregar o filtro padrão da página de termos.  
+    Carregar o filtro padrão da página do node, isso é bom para blocos de taxonomia relacionados.  
+    Limitar termos por vocabulário.  
+    Vocabulários: Tags.  
+    Manipulação de múltiplos valores: Filtro para itens que compartilham algum termo.  
+    Mais: Permite múltiplos valores.
+
+#### Filtro contextual Termo de taxonomia: ID do termo, a partir do relacionamento criado anteriormente
+
+![Filtro contextual Termo de taxonomia: ID do termo, a partir do relacionamento criado anteriormente](https://www.diigo.com/file/image/babopeoqzdssbdacsczcrrqdaoa/Conte%C3%BAdo+relacionado+%28Conte%C3%BAdo%29+%7C+Drupal.jpg)
+![Filtro contextual Termo de taxonomia: ID do termo, a partir do relacionamento criado anteriormente](https://www.diigo.com/file/image/babopeoqzdssbdadcozcrrqdaob/Conte%C3%BAdo+relacionado+%28Conte%C3%BAdo%29+%7C+Drupal.jpg)
