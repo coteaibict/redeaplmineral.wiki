@@ -213,3 +213,19 @@ Pelo menu [Gerenciar > Estrutura > Views > Adicionar view(www.redeaplmineral.org
 
 ![Filtro contextual Termo de taxonomia: ID do termo, a partir do relacionamento criado anteriormente](https://www.diigo.com/file/image/babopeoqzdssbdacsczcrrqdaoa/Conte%C3%BAdo+relacionado+%28Conte%C3%BAdo%29+%7C+Drupal.jpg)
 ![Filtro contextual Termo de taxonomia: ID do termo, a partir do relacionamento criado anteriormente](https://www.diigo.com/file/image/babopeoqzdssbdadcozcrrqdaob/Conte%C3%BAdo+relacionado+%28Conte%C3%BAdo%29+%7C+Drupal.jpg)
+
+    3.3. Filtro contextual: Conteúdo: Identificador  
+    Fornecer um valor padrão.  
+    Tipo: ID do conteúdo pela URL.  
+    Mais: Excluir.
+
+#### Filtro contextual: Conteúdo: Identificador
+
+![Filtro contextual: Conteúdo: Identificador](https://www.diigo.com/file/image/babopeoqzdssbdboeezcrrqdbdb/Conte%C3%BAdo+relacionado+%28Conte%C3%BAdo%29+%7C+Drupal.jpg)
+
+    3.4. Configurações da query  
+    Distinto.
+
+#### Configurações da query
+
+![Configurações da query](https://www.diigo.com/file/image/babopeoqzdssbdbsoozcrrqdbeo/Conte%C3%BAdo+relacionado+%28Conte%C3%BAdo%29+%7C+Drupal.jpg)
