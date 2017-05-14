@@ -12,9 +12,13 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
 
 ![Página de administração das views](https://www.diigo.com/file/image/babopeoqzdsrseepcczcrrpeqse/Views+%7C+APL+Mineral.jpg)
 
-## Definição dos conceitos iniciais
+#### Definição dos conceitos iniciais
 
-1. Uma view pode ser de diferentes tipos, que determina a estrutura inicial da consulta. Dependendo do tipo as possibilidades mudam. Módulos também podem prover tipos de views. Os tipos possíveis com as funções implementadas até agora são:
+## Tipos de views
+
+**1.** Uma view pode ser de diferentes tipos, que determina a estrutura inicial da consulta. Dependendo do tipo as possibilidades mudam. Módulos também podem prover tipos de views. 
+
+#### Tipos de view possíveis com as funções implementadas até agora:
 
     1.1. Comentários: Pela entidade "comment" (módulo Comment).  
     1.2. Log entries: Por mensagens de registro no sistema (módulo Database Logging).  
@@ -29,9 +33,13 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
     1.11. Custom block: Pela entidade "block_content" (módulo Custom Block).  
     1.12. Index Busca padrão: Pelos resultados providos pelo índice de pesquisa "Busca padrão" (módulo Search API).
 
-2. Uma view é formada por uma consulta base (display master/default), determinada inicialmente pelo tipo, e por outros displays opcionais, que geralmente contém pequenas variações da consulta base e podem ser complementares entre si. Cada display tem seu propósito, algumas particularidades, e módulos podem prover outros tipos de displays. Os tipos possíveis com as funções implementadas até agora são:
+## Tipos de displays
 
-    2.1. Default: Serve de base na criação de displays adicionais.  
+**2.** Uma view é formada por uma consulta base (display master/default), determinada inicialmente pelo tipo, e por outros displays opcionais, que geralmente contém pequenas variações da consulta base e podem ser complementares entre si. Cada display tem seu propósito, algumas particularidades, e módulos podem prover outros tipos de displays.
+
+#### Tipos de displays possíveis com as funções implementadas até agora:
+
+    2.1. Padrão: Obrigatório. É base na criação de displays adicionais.  
     2.2. Anexo: Anexo a um ou mais displays. Geralmente complementar.  
     2.3. Bloco: Cria uma exibição na estrutura de bloco, podendo ser gerenciado na página de administração de blocos.  
     2.4. Embed: Permite incorporar um outro display ou view.  
@@ -40,9 +48,13 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
     2.7. Feed: Gera resultado em formato XML. Obrigatório informar uma URL para exibição do resultado.  
     2.8. Página: Resulta em uma página. Obrigatório informar uma URL para exibição do resultado.
 
-3. Uma view pode sobrescrever a exibição de uma página já existente no sistema. Por exemplo, se for criado um display do tipo Página e definido que a URL do display é igual a uma URL do sistema, o HTML gerado para tal URL será composto pela view. Caso tenha mais de um display do tipo Página com a mesma definição de URL, será considerada a view que foi salva mais recente.
+## Reescrita páginas com views
 
-4. Características comuns entre os displays de uma view:
+**3.** Uma view pode sobrescrever a exibição de uma página já existente no sistema. Por exemplo, se for criado um display do tipo Página e definido que a URL do display é igual a uma URL do sistema, o HTML gerado para tal URL será composto pela view. Caso tenha mais de um display do tipo Página com a mesma definição de URL, será considerada a view que foi salva mais recente.
+
+## Opções de configurações das views
+
+#### 4. Características comuns entre os displays de uma view:
 
     4.1. Mostrar o nome: Exibido no topo da administração da view.  
     4.2. Título: O título a ser exibido no resultado.  
@@ -55,13 +67,13 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
     4.9. Comportamento quando sem resultados: Exibido quando a consulta não retornar resultados.  
     4.10. Paginador: Configurações do paginador dos resultados.
 
-    **Avançado**
+    Avançado
 
     4.11. Filtros contextuais: Dados determinados contextualmente, com parâmetros avançados na consulta, para tratar os resultados.  
     4.12. Relacionamentos: Relações adicionais à consulta. Pode possibilitar mais opções de campos, filtros contextuais e outras configurações não disponíveis na consulta inicial.  
     4.13. Formulário exposto: Configurações do comportamento das opções dos filtros expostos, caso haja algum.
 
-    **Outros**
+    Outros
 
         4.13.1. Identificador textual: Nome de máquina do display, para identificação no sistema.  
         4.13.2. Administrative comment: Comentários administrativos.  
@@ -73,7 +85,9 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
         4.13.8. Armazenamento de cache: Configura cache para os resultados.  
         4.13.9. Classe CSS class: Determina classes CSS para o display.
 
-5. Características próprias dos tipos de displays de uma view:
+## Opções de configurações de displays
+
+#### 5. Características próprias dos principais tipos de display:
 
     5.1. Anexo
 
@@ -102,3 +116,36 @@ Por exemplo, a view **Glossário**, que nos dá uma página com listagem de todo
         5.4.1. Endereço: Configura a URL para o resultado.
         5.4.2. Menu: Configura um item de menu com destino para o resultado.
         5.4.3. Acesso: Configura controle de acesso.
+
+## Análise das particularidades da view **Glossário** (para estudo)
+
+* Tipo: Conteúdo.  
+* Displays (2): Página e Anexo.
+
+    * Display Página
+
+        * Filtros contextuais: Conteúdo: Título  
+        QUANDO O VALOR DO FILTRO NÃO ESTÁ NA URL  
+        Fornecer um valor padrão  
+        Type: Fixo  
+        Valor fixo: a  
+        QUANDO O VALOR DO FILTRO ESTÁ NA URL OU FOI DEFINIDO UM VALOR PADRÃO  
+        Especifique o critério de validação  
+        Validador: Basic validation  
+        Ação a prosseguir caso o valor do filtro não seja validado: Exibir "Página não encontrada"  
+        MAIS: Modo glossário
+
+    * Display Anexo
+
+        * CONFIGURAÇÕES DE ANEXOS  
+        Anexar a: Múltiplos displays (todos selecionados)
+
+        * FILTROS CONTEXTUAIS: Conteúdo: Título  
+        QUANDO O VALOR DO FILTRO NÃO ESTÁ DISPONÍVEL  
+        Exibir contagem de registros com link  
+        Exibir itens na mesma linha  
+        QUANDO O VALOR DO FILTRO ESTÁ DISPONÍVEL OU É FORNECIDO UM DEFAULT  
+        Especifique o critério de validação  
+        Validador: Basic validation  
+        Ação a prosseguir caso o valor do filtro não seja validado: Esconder view  
+        MAIS: Modo glossário
