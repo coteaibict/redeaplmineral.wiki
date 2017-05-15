@@ -12,5 +12,7 @@
     * [[Administração de blocos|Administração-de-blocos]]  
 * Listagens e exibição de conteúdo dinâmico  
     * [[Administração das listagens e exibição de conteúdo dinâmico|Administração---Listagens-e-exibição-de-conteúdo-dinâmico]]  
+* Itens comuns na administração em geral  
+    * [[Informações sobre arquivos|Informações-sobre-arquivos]]  
 * Glossário  
     * [[Expressões comuns de administração|Glossário---Expressões-comuns-de-administração]]
