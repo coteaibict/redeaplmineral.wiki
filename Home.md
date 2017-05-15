@@ -1,4 +1,4 @@
-## Manual de uso e administração.
+## Índice - Manual de uso e administração
 
 * Conteúdo  
     * [[Administração de conteúdos e arquivos (media)|Administração-de-conteúdos-e-arquivos-(media)]]  
