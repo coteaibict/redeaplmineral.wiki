@@ -32,6 +32,8 @@ Crie um novo bloco personalizado conforme o manual de [criação de bloco person
 
 No Corpo, clique em Código Fonte e adicionei o seguinte código
 
->  <div class="more-link">
-   <a href="http://google.com">Veja mais</a>
- </div>
+```
+<div class="more-link">
+  <a href="http://google.com">Veja mais</a>
+</div>
+```
