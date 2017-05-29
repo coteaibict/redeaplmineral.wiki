@@ -29,3 +29,11 @@ A criação de um bloco personalizado funciona bem semelhante à criação de um
 
 ### Criando botão 'veja mais' com custom block
 Crie um novo bloco personalizado conforme o manual de [criação de bloco personalizado](https://github.com/coteaibict/redeaplmineral/wiki/Administra%C3%A7%C3%A3o-de-blocos#lista-e-cria%C3%A7%C3%A3o-de-blocos-personalizados).
+
+No Corpo, clique em Código Fonte e adicionei o seguinte código
+
+`
+ <div class="more-link">
+   <a href="http://google.com">Veja mais</a>
+ </div>
+`
