@@ -26,3 +26,5 @@ A criação de um bloco personalizado funciona bem semelhante à criação de um
 
 ### Formulário de criação de bloco personalizado
 ![Formulário de criação de bloco personalizado](https://www.diigo.com/file/image/babopeoqzdsrscpabdzcrrpdrbd/Adicionar+bloco+customizado+%7C+APL+Mineral.jpg)
+
+### Criando botão 'veja mais' com custom block
