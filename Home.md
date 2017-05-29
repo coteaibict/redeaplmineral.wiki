@@ -10,7 +10,7 @@
     * [[Administração de usuários e grupos|Administração-de-usuários-e-grupos]]  
 * Blocos  
     * [[Administração de blocos|Administração-de-blocos]]  
-* Listagens e exibição de conteúdo dinâmico  
+* Listagens e exibição de conteúdo dinâmico (views)  
     * [[Administração das listagens e exibição de conteúdo dinâmico|Administração---Listagens-e-exibição-de-conteúdo-dinâmico]]  
 * Itens comuns na administração em geral  
     * [[Informações sobre arquivos|Informações-sobre-arquivos]]  
