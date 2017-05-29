@@ -13,6 +13,7 @@
     * [[Criando bloco personalizado 'Veja mais'|Administração-de-blocos#criando-botão-veja-mais-com-custom-block]]
 * Listagens e exibição de conteúdo dinâmico (views)  
     * [[Administração das listagens e exibição de conteúdo dinâmico|Administração---Listagens-e-exibição-de-conteúdo-dinâmico]]  
+    * [[Inserindo estilo na Listagem|listagem-dinâmica]]  
 * Itens comuns na administração em geral  
     * [[Informações sobre arquivos|Informações-sobre-arquivos]]  
 * Glossário  
