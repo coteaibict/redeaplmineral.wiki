@@ -28,3 +28,4 @@ A criação de um bloco personalizado funciona bem semelhante à criação de um
 ![Formulário de criação de bloco personalizado](https://www.diigo.com/file/image/babopeoqzdsrscpabdzcrrpdrbd/Adicionar+bloco+customizado+%7C+APL+Mineral.jpg)
 
 ### Criando botão 'veja mais' com custom block
+Crie um novo bloco personalizado conforme o manual de [criação de bloco personalizado](https://github.com/coteaibict/redeaplmineral/wiki/Administra%C3%A7%C3%A3o-de-blocos#lista-e-cria%C3%A7%C3%A3o-de-blocos-personalizados).
